@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Catálogo de Zapatillas - Velocity Run</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+        }
+
+        .carousel-item {
+            min-height: 500px;
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-card img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .badge-custom {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+
+        .testimonial-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .testimonial-quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            margin: 30px 0;
+        }
+
+        .footer-section {
+            background-color: #f8f9fa;
+            padding: 60px 0;
+            border-top: 1px solid #dee2e6;
+        }
+
+        .social-links a {
+            margin: 0 15px;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: #764ba2;
+        }
+
+        .newsletter-form {
+            max-width: 400px;
+            margin: 30px auto;
+        }
+
+        .category-title {
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+
+        .product-badge {
+            position: relative;
+        }
+
+        .product-badge-label {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #333;">
+        <div class="container">
+            <a class="navbar-brand" href="#" style="font-weight: bold; font-size: 1.5rem;">Zapatillas Deportivas “Velocity Run”</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#carousel">Destacados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#running">Running</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#entrenamiento">Entrenamiento</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#lifestyle">Lifestyle</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#especial">Edición Especial</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#newsletter">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="text-center mb-4">Bienvenido a Velocity Run</h1>
+            <p class="text-center mb-5">Corre como los campeones. Tecnología que impulsa tu siguiente récord.</p>
+        </div>
+    </section>
+
+    <section id="carousel" class="py-5">
+        <div class="container">
+            <div id="carouselProductos" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                   
+                    <div class="carousel-item active">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <img src="https://picsum.photos/400/400?random=10" class="img-fluid rounded"
+                                    alt="Velocity X-Pro">
+                            </div>
+                            <div class="col-md-6">
+                                <h2>Velocity X-Pro</h2>
+                                <p class="text-muted">Modelo Premium para Corredores de Alto Rendimiento</p>
+                                <h3 class="text-primary">$120</h3>
+                                <p>Diseñada con tecnología de amortiguación avanzada y materiales ultraligeros para
+                                    máximo rendimiento en competencia.</p>
+                                <div class="btn-group" role="group">
+                                    <a href="#running" class="btn btn-primary btn-lg">Comprar Ahora</a>
+                                    <button type="button" class="btn btn-outline-primary btn-lg">Añadir al Carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                  
+                    <div class="carousel-item">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <img src="https://picsum.photos/400/400?random=11" class="img-fluid rounded"
+                                    alt="Velocity Trail">
+                            </div>
+                            <div class="col-md-6">
+                                <h2>Velocity Trail Runner</h2>
+                                <p class="text-muted">Perfecta para Terrenos Accidentados</p>
+                                <h3 class="text-primary">$110</h3>
+                                <p>Suela con tracción superior, protección reforzada y comodidad incomparable para
+                                    entrenamientos en terrenos variados.</p>
+                                <div class="btn-group" role="group">
+                                    <a href="#running" class="btn btn-primary btn-lg">Comprar Ahora</a>
+                                    <button type="button" class="btn btn-outline-primary btn-lg">Añadir al Carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                   
+                    <div class="carousel-item">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <img src="https://picsum.photos/400/400?random=12" class="img-fluid rounded"
+                                    alt="Velocity Urban">
+                            </div>
+                            <div class="col-md-6">
+                                <h2>Velocity Urban</h2>
+                                <p class="text-muted">Estilo Urbano con Rendimiento Deportivo</p>
+                                <h3 class="text-primary">$95</h3>
+                                <p>Combina diseño moderno con tecnología de amortiguación, ideal para el uso diario y
+                                    entrenamientos casuales.</p>
+                                <div class="btn-group" role="group">
+                                    <a href="#lifestyle" class="btn btn-primary btn-lg">Comprar Ahora</a>
+                                    <button type="button" class="btn btn-outline-primary btn-lg">Añadir al Carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselProductos"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselProductos"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+  
+    <section id="running" class="py-5" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 class="category-title">Running - Zapatillas para Correr Largas Distancias</h2>
+            <div class="row g-4">
+              
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=20" class="card-img-top" alt="Running 1">
+                            <span class="product-badge-label">Nuevo</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Sprint 100</h5>
+                            <p class="card-text text-muted">Ultraligeras</p>
+                            <h6 class="text-primary">$89.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+             
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=21" class="card-img-top" alt="Running 2">
+                            <span class="product-badge-label" style="background-color: #28a745;">Bestseller</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Pro Max</h5>
+                            <p class="card-text text-muted">Máxima Amortiguación</p>
+                            <h6 class="text-primary">$125.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+             
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=22" class="card-img-top" alt="Running 3">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Comfort Run</h5>
+                            <p class="card-text text-muted">Para Principiantes</p>
+                            <h6 class="text-primary">$75.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+     
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=23" class="card-img-top" alt="Running 4">
+                            <span class="product-badge-label" style="background-color: #ffc107; color: black;">-20%</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Distance</h5>
+                            <p class="card-text text-muted">Maratón Edition</p>
+                            <h6 class="text-primary"><strike>$99.99</strike> $79.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+          
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=24" class="card-img-top" alt="Running 5">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Speed Elite</h5>
+                            <p class="card-text text-muted">Para Velocistas</p>
+                            <h6 class="text-primary">$135.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=25" class="card-img-top" alt="Running 6">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Breathe</h5>
+                            <p class="card-text text-muted">Transpirables</p>
+                            <h6 class="text-primary">$105.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=26" class="card-img-top" alt="Running 7">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Night Runner</h5>
+                            <p class="card-text text-muted">Con Reflectivos</p>
+                            <h6 class="text-primary">$99.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=27" class="card-img-top" alt="Running 8">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Trail Pro</h5>
+                            <p class="card-text text-muted">Terrenos Variados</p>
+                            <h6 class="text-primary">$115.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=28" class="card-img-top" alt="Running 9">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Stability</h5>
+                            <p class="card-text text-muted">Para Pronadores</p>
+                            <h6 class="text-primary">$109.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=29" class="card-img-top" alt="Running 10">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Flex Runner</h5>
+                            <p class="card-text text-muted">Flexibles</p>
+                            <h6 class="text-primary">$89.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=30" class="card-img-top" alt="Running 11">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Light Weight</h5>
+                            <p class="card-text text-muted">Minimalistas</p>
+                            <h6 class="text-primary">$84.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=31" class="card-img-top" alt="Running 12">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Response</h5>
+                            <p class="card-text text-muted">Respuesta Rápida</p>
+                            <h6 class="text-primary">$119.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=32" class="card-img-top" alt="Running 13">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Long Run</h5>
+                            <p class="card-text text-muted">Resistencia</p>
+                            <h6 class="text-primary">$129.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=33" class="card-img-top" alt="Running 14">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Women Pro</h5>
+                            <p class="card-text text-muted">Diseño Femenino</p>
+                            <h6 class="text-primary">$124.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=34" class="card-img-top" alt="Running 15">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Kids Run</h5>
+                            <p class="card-text text-muted">Para Niños</p>
+                            <h6 class="text-primary">$64.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section id="entrenamiento" class="py-5">
+        <div class="container">
+            <h2 class="category-title">Entrenamiento - Gimnasio y Sesiones Mixtas</h2>
+            <div class="row g-4">
+            
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=40" class="card-img-top" alt="Training 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity CrossFit Pro</h5>
+                            <p class="card-text text-muted">Versatilidad</p>
+                            <h6 class="text-primary">$119.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=41" class="card-img-top" alt="Training 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Weight Lift</h5>
+                            <p class="card-text text-muted">Peso Muerto</p>
+                            <h6 class="text-primary">$109.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=42" class="card-img-top" alt="Training 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Cardio Flex</h5>
+                            <p class="card-text text-muted">Cardio</p>
+                            <h6 class="text-primary">$99.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=43" class="card-img-top" alt="Training 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Pilates</h5>
+                            <p class="card-text text-muted">Flexibilidad</p>
+                            <h6 class="text-primary">$89.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=44" class="card-img-top" alt="Training 5">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity HIIT Pro</h5>
+                            <p class="card-text text-muted">Alta Intensidad</p>
+                            <h6 class="text-primary">$114.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=45" class="card-img-top" alt="Training 6">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Gym Master</h5>
+                            <p class="card-text text-muted">Estabilidad</p>
+                            <h6 class="text-primary">$104.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=46" class="card-img-top" alt="Training 7">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Sprint Mix</h5>
+                            <p class="card-text text-muted">Mixto</p>
+                            <h6 class="text-primary">$109.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=47" class="card-img-top" alt="Training 8">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Recovery</h5>
+                            <p class="card-text text-muted">Recuperación</p>
+                            <h6 class="text-primary">$94.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=48" class="card-img-top" alt="Training 9">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Boost</h5>
+                            <p class="card-text text-muted">Energía</p>
+                            <h6 class="text-primary">$119.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=49" class="card-img-top" alt="Training 10">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Power Zone</h5>
+                            <p class="card-text text-muted">Potencia</p>
+                            <h6 class="text-primary">$124.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=50" class="card-img-top" alt="Training 11">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Agility</h5>
+                            <p class="card-text text-muted">Agilidad</p>
+                            <h6 class="text-primary">$114.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=51" class="card-img-top" alt="Training 12">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Balance</h5>
+                            <p class="card-text text-muted">Equilibrio</p>
+                            <h6 class="text-primary">$99.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=52" class="card-img-top" alt="Training 13">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Strength</h5>
+                            <p class="card-text text-muted">Fuerza</p>
+                            <h6 class="text-primary">$129.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=53" class="card-img-top" alt="Training 14">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Endurance</h5>
+                            <p class="card-text text-muted">Resistencia</p>
+                            <h6 class="text-primary">$119.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=54" class="card-img-top" alt="Training 15">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Complete</h5>
+                            <p class="card-text text-muted">Integral</p>
+                            <h6 class="text-primary">$139.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section id="lifestyle" class="py-5" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 class="category-title">Lifestyle - Estilo Urbano con Comodidad Deportiva</h2>
+            <div class="row g-4">
+               
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=60" class="card-img-top" alt="Lifestyle 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Urban Chic</h5>
+                            <p class="card-text text-muted">Diseño Elegante</p>
+                            <h6 class="text-primary">$85.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=61" class="card-img-top" alt="Lifestyle 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Street Style</h5>
+                            <p class="card-text text-muted">Trendy</p>
+                            <h6 class="text-primary">$95.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=62" class="card-img-top" alt="Lifestyle 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Casual Comfort</h5>
+                            <p class="card-text text-muted">Comodidad</p>
+                            <h6 class="text-primary">$79.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=63" class="card-img-top" alt="Lifestyle 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Weekend Vibes</h5>
+                            <p class="card-text text-muted">Relajado</p>
+                            <h6 class="text-primary">$89.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=64" class="card-img-top" alt="Lifestyle 5">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity City Blend</h5>
+                            <p class="card-text text-muted">Urbano</p>
+                            <h6 class="text-primary">$99.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=65" class="card-img-top" alt="Lifestyle 6">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Minimal Design</h5>
+                            <p class="card-text text-muted">Minimalista</p>
+                            <h6 class="text-primary">$84.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=66" class="card-img-top" alt="Lifestyle 7">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Bold Step</h5>
+                            <p class="card-text text-muted">Atrevido</p>
+                            <h6 class="text-primary">$109.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=67" class="card-img-top" alt="Lifestyle 8">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Monochrome</h5>
+                            <p class="card-text text-muted">Clásico</p>
+                            <h6 class="text-primary">$94.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=68" class="card-img-top" alt="Lifestyle 9">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Vibrant</h5>
+                            <p class="card-text text-muted">Colores Vibrantes</p>
+                            <h6 class="text-primary">$104.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=69" class="card-img-top" alt="Lifestyle 10">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Retro Classic</h5>
+                            <p class="card-text text-muted">Vintage</p>
+                            <h6 class="text-primary">$99.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=70" class="card-img-top" alt="Lifestyle 11">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Future Look</h5>
+                            <p class="card-text text-muted">Futurista</p>
+                            <h6 class="text-primary">$119.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=71" class="card-img-top" alt="Lifestyle 12">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Eco Style</h5>
+                            <p class="card-text text-muted">Sostenible</p>
+                            <h6 class="text-primary">$114.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=72" class="card-img-top" alt="Lifestyle 13">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Artist Series</h5>
+                            <p class="card-text text-muted">Artístico</p>
+                            <h6 class="text-primary">$124.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=73" class="card-img-top" alt="Lifestyle 14">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Premium Luxury</h5>
+                            <p class="card-text text-muted">Lujo</p>
+                            <h6 class="text-primary">$149.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=74" class="card-img-top" alt="Lifestyle 15">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Allstar</h5>
+                            <p class="card-text text-muted">Icónico</p>
+                            <h6 class="text-primary">$129.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="especial" class="py-5">
+        <div class="container">
+            <h2 class="category-title">Edición Especial - Modelos Limitados y Colaboraciones</h2>
+            <div class="row g-4">
+                
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=80" class="card-img-top" alt="Special 1">
+                            <span class="product-badge-label" style="background-color: #ff1493;">Limitada</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity x Designer</h5>
+                            <p class="card-text text-muted">Colaboración Exclusiva</p>
+                            <h6 class="text-primary">$199.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=81" class="card-img-top" alt="Special 2">
+                            <span class="product-badge-label" style="background-color: #ff1493;">Limitada</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Olympic Edition</h5>
+                            <p class="card-text text-muted">Edición de Campeones</p>
+                            <h6 class="text-primary">$249.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=82" class="card-img-top" alt="Special 3">
+                            <span class="product-badge-label" style="background-color: #ff1493;">Limitada</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Gold Collection</h5>
+                            <p class="card-text text-muted">Dorado Exclusivo</p>
+                            <h6 class="text-primary">$229.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=83" class="card-img-top" alt="Special 4">
+                            <span class="product-badge-label" style="background-color: #ff1493;">Limitada</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity x Artist</h5>
+                            <p class="card-text text-muted">Arte en Zapatillas</p>
+                            <h6 class="text-primary">$189.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=84" class="card-img-top" alt="Special 5">
+                            <span class="product-badge-label" style="background-color: #ff1493;">Limitada</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Neon Edition</h5>
+                            <p class="card-text text-muted">Neón Brillante</p>
+                            <h6 class="text-primary">$179.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <div class="product-badge">
+                            <img src="https://picsum.photos/300/300?random=85" class="card-img-top" alt="Special 6">
+                            <span class="product-badge-label" style="background-color: #ff1493;">Limitada</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Camila Torres</h5>
+                            <p class="card-text text-muted">Firma de Atleta</p>
+                            <h6 class="text-primary">$219.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=86" class="card-img-top" alt="Special 7">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Carbon Tech</h5>
+                            <p class="card-text text-muted">Tecnología Premium</p>
+                            <h6 class="text-primary">$239.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=87" class="card-img-top" alt="Special 8">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Heritage</h5>
+                            <p class="card-text text-muted">Histórico</p>
+                            <h6 class="text-primary">$199.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=88" class="card-img-top" alt="Special 9">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Quantum</h5>
+                            <p class="card-text text-muted">Futuro Hoy</p>
+                            <h6 class="text-primary">$259.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=89" class="card-img-top" alt="Special 10">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Metallic</h5>
+                            <p class="card-text text-muted">Efecto Espejo</p>
+                            <h6 class="text-primary">$209.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=90" class="card-img-top" alt="Special 11">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Dragon</h5>
+                            <p class="card-text text-muted">Edición Asia</p>
+                            <h6 class="text-primary">$189.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=91" class="card-img-top" alt="Special 12">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Phoenix Rising</h5>
+                            <p class="card-text text-muted">Renacimiento</p>
+                            <h6 class="text-primary">$219.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=92" class="card-img-top" alt="Special 13">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Crystal</h5>
+                            <p class="card-text text-muted">Transparencia</p>
+                            <h6 class="text-primary">$249.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=93" class="card-img-top" alt="Special 14">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Supernova</h5>
+                            <p class="card-text text-muted">Explosión de Energía</p>
+                            <h6 class="text-primary">$229.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card">
+                        <img src="https://picsum.photos/300/300?random=94" class="card-img-top" alt="Special 15">
+                        <div class="card-body">
+                            <h5 class="card-title">Velocity Infinity</h5>
+                            <p class="card-text text-muted">Sin Límites</p>
+                            <h6 class="text-primary">$279.99</h6>
+                            <button class="btn btn-success btn-sm w-100">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="testimonial-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center">
+                    <img src="https://picsum.photos/300/300?random=100" class="img-fluid rounded-circle"
+                        style="width: 300px; height: 300px; object-fit: cover;" alt="Camila Torres">
+                </div>
+                <div class="col-md-6">
+                    <h2>Testimonio Destacado</h2>
+                    <p style="font-size: 1.25rem; font-weight: bold;">Camila Torres Campeona Olímpica 800m</p>
+                    <div class="testimonial-quote">
+                        "Desde que uso las Velocity X-Pro, siento que vuelo en cada zancada. Comodidad, ligereza y
+                        potencia en un solo paso. Son las zapatillas que me llevaron al podio olímpico."
+                    </div>
+                    <p class="mb-4">Con 5 años usando Velocity, Camila ha roto su propio récord personal y sigue
+                        innovando en el deporte.</p>
+                    <a href="#especial" class="btn btn-light btn-lg">Descubre la Edición Especial Velocity X-Pro</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="newsletter" class="footer-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>Únete a la Comunidad Velocity</h2>
+                <p style="font-size: 1.25rem; color: #667eea; font-weight: bold;">Más de 10,000 corredores confían en
+                    Velocity</p>
+            </div>
+
+            <div class="social-links text-center mb-5">
+                <a href="https://instagram.com" target="_blank">📸 Instagram</a>
+                <a href="https://tiktok.com" target="_blank">🎬 TikTok</a>
+                <a href="https://youtube.com" target="_blank">🎥 YouTube</a>
+            </div>
+
+            <div class="newsletter-form">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Newsletter Exclusivo</h5>
+                        <p class="text-center text-muted">Recibe lanzamientos exclusivos y promociones de primera
+                            línea</p>
+                        <form>
+                            <div class="mb-3">
+                                <input type="email" class="form-control form-control-lg" id="newsletter-email"
+                                    placeholder="Tu correo electrónico" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100">Suscribirse</button>
+                        </form>
+                        <p class="text-muted text-center mt-3" style="font-size: 0.85rem;">No compartimos tus datos.
+                            Solo promociones exclusivas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Velocity Run</h5>
+                    <p>Las zapatillas que impulsan tus metas deportivas.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#running" class="text-white text-decoration-none">Running</a></li>
+                        <li><a href="#entrenamiento" class="text-white text-decoration-none">Entrenamiento</a></li>
+                        <li><a href="#lifestyle" class="text-white text-decoration-none">Lifestyle</a></li>
+                        <li><a href="#especial" class="text-white text-decoration-none">Edición Especial</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Soporte</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Contacto</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Política de Devoluciones</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <p class="text-center mb-0">© 2026 Velocity. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
